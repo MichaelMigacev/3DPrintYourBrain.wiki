@@ -15,5 +15,18 @@ This one is entirely up to you but it helped me understand the inner working of 
 If you want a basic run through [here](https://www.youtube.com/watch?v=gAkwW2tuIqE "Fireship video"), if you don't \
 then I recommend [this](https://www.youtube.com/watch?v=Gjnup-PuquQ "100 secs only") 100 second video on the topic.
 
+### Pulling the Docker Image
+After installing Docker you are now ready to pull the image onto your computer. \
+For that open Docker Desktop and go to the searchbar. Type in this:
+
+```
+michamigacev/printyourbrain
+```
+and pull the image!
+
+![Image depicting the search in the searchbar](https://github.com/MichaelMigacev/3DPrintYourBrain/blob/main/pictures/pull_image.png "This is how you pull the Image")
+
+
+
 
 
