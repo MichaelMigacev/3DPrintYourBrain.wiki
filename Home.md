@@ -34,6 +34,24 @@ To do that go to "import mesh" and import your files.
 
 ![Image depicting the "import mesh" command](https://github.com/MichaelMigacev/3DPrintYourBrain/blob/main/pictures/meshlab_9.png "Here is where to click")
 
+Note that the subcortical files look like cubes, this is intended so don't worry.
+
+![Image depicting the brain in meshlab](https://github.com/MichaelMigacev/3DPrintYourBrain/blob/main/pictures/meshlab_18.png "This is your brain")
+
+Now start by importing one brainhalf and the corresponding subcortical parts.\
+They are the ones. That are inside the brain half.
+
+![Image depicting the brainhalf in meshlab](https://github.com/MichaelMigacev/3DPrintYourBrain/blob/main/pictures/meshlab_19.png "This is your brain")
+
+Not the blob outside of it. That is the cerrebellum.\
+You can check with files you want to import by importing everything and then making the rest invisible on the right side.
+![Image depicting the make invisible command in meshlab](https://github.com/MichaelMigacev/3DPrintYourBrain/blob/main/pictures/meshlab_20.png "This is your brain")
+
+Now that you know which part to smooth let's import that again.\
+First we want to see if we have any big bumps
+
+
+
 
 
 
