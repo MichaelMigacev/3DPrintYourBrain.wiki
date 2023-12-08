@@ -49,6 +49,54 @@ You can check with files you want to import by importing everything and then mak
 
 Now that you know which part to smooth let's import that again.\
 First we want to see if we have any big bumps
+![Image depicting a small bump](https://github.com/MichaelMigacev/3DPrintYourBrain/blob/main/pictures/meshlab_5.png "This is a small bump")
+
+Here we have a rather small bump depicted as it was difficult to find a bigger one.\
+This one is probably small enough that it vanishes after smoothing.\
+
+But considering that you might have a bump in there you have to select that part with the selcting tool.
+![Image depicting selected small bump](https://github.com/MichaelMigacev/3DPrintYourBrain/blob/main/pictures/meshlab_6.png "This is a small bump")
+
+Beware to only select that and not the stuff behind it. 
+![Image depicting selected small bump with stuff behind it also selected](https://github.com/MichaelMigacev/3DPrintYourBrain/blob/main/pictures/meshlab_7.png "This is a small bump")
+
+Also make sure that you don't misss stuff and rotate your brain.
+![Image depicting selected small bump with stuff unselected](https://github.com/MichaelMigacev/3DPrintYourBrain/blob/main/pictures/meshlab_4.png "This is a small bump")
+
+After you have made a selection you can taubin smooth you selection\
+Here you can try different parameters to get it smoother.\
+Make sure to use the "preview" button and remember that it does\
+not have to be perfect as it is the first of 2 smooths.
+![Image depicting taubin smooth](https://github.com/MichaelMigacev/3DPrintYourBrain/blob/main/pictures/meshlab_1.png "This is a small bump")
+![Image depicting taubin smooth](https://github.com/MichaelMigacev/3DPrintYourBrain/blob/main/pictures/meshlab_2.png "This is a small bump")
+
+After you have done that you can combine all your surfaces by flattening all visible layers.
+![Image depicting Flattening Command](https://github.com/MichaelMigacev/3DPrintYourBrain/blob/main/pictures/meshlab_10.png "This is a small bump")
+
+Now you are ready for smoothing!\
+For this you can select the ScaleDependent Laplacian Smooth
+![Image depicting ScaleDependent Laplacian Smooth Command](https://github.com/MichaelMigacev/3DPrintYourBrain/blob/main/pictures/meshlab_12.png "This is a small bump")
+
+Then input these recommended parameters.
+![Image depicting the ScaleDependent Laplacian Smooth Window](https://github.com/MichaelMigacev/3DPrintYourBrain/blob/main/pictures/meshlab_13.png "This is a small bump") 
+
+You are encouraged to play around and preview you selection.
+![Image depicting preview smooth](https://github.com/MichaelMigacev/3DPrintYourBrain/blob/main/pictures/meshlab_14.png "This is a smooth brain")
+
+Wow, you are almost there!\
+Now export the model (make sure to select .stl file format).
+![Image depicting exporting the file with .stl file format](https://github.com/MichaelMigacev/3DPrintYourBrain/blob/main/pictures/meshlab_16.png "This is the export")
+
+And press these recommended options:
+![Image depicting recommended option: no materialised colour encoding](https://github.com/MichaelMigacev/3DPrintYourBrain/blob/main/pictures/meshlab_17.png "This is the export")
+
+Now do that for the other brainhalf and the cerrebellum.
+And you are ready to print!
+Import that into your slicer and enjoy!
+
+
+
+
 
 
 
