@@ -30,7 +30,7 @@ and pull the image!
 ### Working With Meshlab
 
 First I recommend you to import your .stl files and check how the process turned out.\
-To do that go to "import mesh" and import your files.\
+To do that go to "import mesh" and import your files.
 
 ![Image depicting the "import mesh" command](https://github.com/MichaelMigacev/3DPrintYourBrain/blob/main/pictures/meshlab_9.png "Here is where to click")
 
