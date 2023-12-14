@@ -77,7 +77,9 @@ Now you are ready for smoothing!\
 For this you can select the ScaleDependent Laplacian Smooth
 ![Image depicting ScaleDependent Laplacian Smooth Command](https://github.com/MichaelMigacev/3DPrintYourBrain/blob/main/pictures/meshlab_12.png "This is a small bump")
 
-Then input these recommended parameters.
+Then input these recommended parameters.\
+Notice I have 2 brain halves here, you should have only one on screen.
+
 ![Image depicting the ScaleDependent Laplacian Smooth Window](https://github.com/MichaelMigacev/3DPrintYourBrain/blob/main/pictures/meshlab_13.png "This is a small bump") 
 
 You are encouraged to play around and preview you selection.
